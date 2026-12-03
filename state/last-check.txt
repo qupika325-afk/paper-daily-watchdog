@@ -1,1 +1,1 @@
-2026-12-02 05:53:48 UTC verdict=dispatch target=qupika325-afk/zotero-arxiv-daily
+2026-12-03 10:21:04 UTC verdict=dispatch target=qupika325-afk/zotero-arxiv-daily
